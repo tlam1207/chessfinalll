@@ -1,0 +1,422 @@
+{
+  "normal": {
+    "board_detected": "7/7",
+    "avg_square_agreement_pct": 100.0,
+    "avg_processing_ms": 1405.1,
+    "details": [
+      {
+        "image": "01_endgame_1pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9962,
+        "piece_count": 1,
+        "ref_piece_count": 1,
+        "square_agreement": 1.0,
+        "processing_ms": 1811.6
+      },
+      {
+        "image": "02_endgame_mid_10pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.996,
+        "piece_count": 8,
+        "ref_piece_count": 8,
+        "square_agreement": 1.0,
+        "processing_ms": 1426.9
+      },
+      {
+        "image": "03_midgame_a_14pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9962,
+        "piece_count": 14,
+        "ref_piece_count": 14,
+        "square_agreement": 1.0,
+        "processing_ms": 1188.8
+      },
+      {
+        "image": "04_midgame_b_27pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 27,
+        "ref_piece_count": 27,
+        "square_agreement": 1.0,
+        "processing_ms": 1139.5
+      },
+      {
+        "image": "05_opening_a_31pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 31,
+        "ref_piece_count": 31,
+        "square_agreement": 1.0,
+        "processing_ms": 1342.5
+      },
+      {
+        "image": "06_opening_full_32pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 32,
+        "ref_piece_count": 32,
+        "square_agreement": 1.0,
+        "processing_ms": 1300.1
+      },
+      {
+        "image": "07_vang_bac_26pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9955,
+        "piece_count": 26,
+        "ref_piece_count": 26,
+        "square_agreement": 1.0,
+        "processing_ms": 1626.5
+      }
+    ]
+  },
+  "dark": {
+    "board_detected": "7/7",
+    "avg_square_agreement_pct": 100.0,
+    "avg_processing_ms": 1619.8,
+    "details": [
+      {
+        "image": "01_endgame_1pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 1,
+        "ref_piece_count": 1,
+        "square_agreement": 1.0,
+        "processing_ms": 1365.0
+      },
+      {
+        "image": "02_endgame_mid_10pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.996,
+        "piece_count": 8,
+        "ref_piece_count": 8,
+        "square_agreement": 1.0,
+        "processing_ms": 1460.5
+      },
+      {
+        "image": "03_midgame_a_14pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9962,
+        "piece_count": 14,
+        "ref_piece_count": 14,
+        "square_agreement": 1.0,
+        "processing_ms": 1756.3
+      },
+      {
+        "image": "04_midgame_b_27pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 27,
+        "ref_piece_count": 27,
+        "square_agreement": 1.0,
+        "processing_ms": 1840.9
+      },
+      {
+        "image": "05_opening_a_31pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9962,
+        "piece_count": 31,
+        "ref_piece_count": 31,
+        "square_agreement": 1.0,
+        "processing_ms": 1743.0
+      },
+      {
+        "image": "06_opening_full_32pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 32,
+        "ref_piece_count": 32,
+        "square_agreement": 1.0,
+        "processing_ms": 1367.9
+      },
+      {
+        "image": "07_vang_bac_26pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9956,
+        "piece_count": 26,
+        "ref_piece_count": 26,
+        "square_agreement": 1.0,
+        "processing_ms": 1804.6
+      }
+    ]
+  },
+  "bright_glare": {
+    "board_detected": "7/7",
+    "avg_square_agreement_pct": 99.78,
+    "avg_processing_ms": 1618.5,
+    "details": [
+      {
+        "image": "01_endgame_1pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9958,
+        "piece_count": 1,
+        "ref_piece_count": 1,
+        "square_agreement": 0.9844,
+        "processing_ms": 1233.8
+      },
+      {
+        "image": "02_endgame_mid_10pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 8,
+        "ref_piece_count": 8,
+        "square_agreement": 1.0,
+        "processing_ms": 1508.9
+      },
+      {
+        "image": "03_midgame_a_14pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 14,
+        "ref_piece_count": 14,
+        "square_agreement": 1.0,
+        "processing_ms": 1411.3
+      },
+      {
+        "image": "04_midgame_b_27pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 27,
+        "ref_piece_count": 27,
+        "square_agreement": 1.0,
+        "processing_ms": 1685.4
+      },
+      {
+        "image": "05_opening_a_31pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 31,
+        "ref_piece_count": 31,
+        "square_agreement": 1.0,
+        "processing_ms": 2168.3
+      },
+      {
+        "image": "06_opening_full_32pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9957,
+        "piece_count": 32,
+        "ref_piece_count": 32,
+        "square_agreement": 1.0,
+        "processing_ms": 1451.4
+      },
+      {
+        "image": "07_vang_bac_26pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9955,
+        "piece_count": 26,
+        "ref_piece_count": 26,
+        "square_agreement": 1.0,
+        "processing_ms": 1870.5
+      }
+    ]
+  },
+  "shadow_gradient": {
+    "board_detected": "7/7",
+    "avg_square_agreement_pct": 98.88,
+    "avg_processing_ms": 1481.5,
+    "details": [
+      {
+        "image": "01_endgame_1pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 2,
+        "ref_piece_count": 1,
+        "square_agreement": 0.9844,
+        "processing_ms": 1470.3
+      },
+      {
+        "image": "02_endgame_mid_10pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.996,
+        "piece_count": 9,
+        "ref_piece_count": 8,
+        "square_agreement": 0.9844,
+        "processing_ms": 1619.7
+      },
+      {
+        "image": "03_midgame_a_14pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9962,
+        "piece_count": 15,
+        "ref_piece_count": 14,
+        "square_agreement": 0.9844,
+        "processing_ms": 1589.4
+      },
+      {
+        "image": "04_midgame_b_27pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 28,
+        "ref_piece_count": 27,
+        "square_agreement": 0.9844,
+        "processing_ms": 1714.6
+      },
+      {
+        "image": "05_opening_a_31pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 32,
+        "ref_piece_count": 31,
+        "square_agreement": 0.9844,
+        "processing_ms": 1367.2
+      },
+      {
+        "image": "06_opening_full_32pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 32,
+        "ref_piece_count": 32,
+        "square_agreement": 1.0,
+        "processing_ms": 1222.3
+      },
+      {
+        "image": "07_vang_bac_26pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9956,
+        "piece_count": 26,
+        "ref_piece_count": 26,
+        "square_agreement": 1.0,
+        "processing_ms": 1387.3
+      }
+    ]
+  },
+  "gaussian_noise": {
+    "board_detected": "7/7",
+    "avg_square_agreement_pct": 99.55,
+    "avg_processing_ms": 1669.4,
+    "details": [
+      {
+        "image": "01_endgame_1pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 1,
+        "ref_piece_count": 1,
+        "square_agreement": 1.0,
+        "processing_ms": 1716.9
+      },
+      {
+        "image": "02_endgame_mid_10pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9956,
+        "piece_count": 8,
+        "ref_piece_count": 8,
+        "square_agreement": 1.0,
+        "processing_ms": 2473.4
+      },
+      {
+        "image": "03_midgame_a_14pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9959,
+        "piece_count": 14,
+        "ref_piece_count": 14,
+        "square_agreement": 1.0,
+        "processing_ms": 1290.8
+      },
+      {
+        "image": "04_midgame_b_27pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9957,
+        "piece_count": 27,
+        "ref_piece_count": 27,
+        "square_agreement": 1.0,
+        "processing_ms": 1929.6
+      },
+      {
+        "image": "05_opening_a_31pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9958,
+        "piece_count": 31,
+        "ref_piece_count": 31,
+        "square_agreement": 1.0,
+        "processing_ms": 1657.2
+      },
+      {
+        "image": "06_opening_full_32pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9957,
+        "piece_count": 32,
+        "ref_piece_count": 32,
+        "square_agreement": 1.0,
+        "processing_ms": 1065.4
+      },
+      {
+        "image": "07_vang_bac_26pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9954,
+        "piece_count": 26,
+        "ref_piece_count": 26,
+        "square_agreement": 0.9688,
+        "processing_ms": 1552.6
+      }
+    ]
+  },
+  "low_contrast": {
+    "board_detected": "7/7",
+    "avg_square_agreement_pct": 100.0,
+    "avg_processing_ms": 1032.4,
+    "details": [
+      {
+        "image": "01_endgame_1pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9962,
+        "piece_count": 1,
+        "ref_piece_count": 1,
+        "square_agreement": 1.0,
+        "processing_ms": 1296.8
+      },
+      {
+        "image": "02_endgame_mid_10pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 8,
+        "ref_piece_count": 8,
+        "square_agreement": 1.0,
+        "processing_ms": 1347.1
+      },
+      {
+        "image": "03_midgame_a_14pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9963,
+        "piece_count": 14,
+        "ref_piece_count": 14,
+        "square_agreement": 1.0,
+        "processing_ms": 1078.5
+      },
+      {
+        "image": "04_midgame_b_27pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9961,
+        "piece_count": 27,
+        "ref_piece_count": 27,
+        "square_agreement": 1.0,
+        "processing_ms": 961.2
+      },
+      {
+        "image": "05_opening_a_31pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9962,
+        "piece_count": 31,
+        "ref_piece_count": 31,
+        "square_agreement": 1.0,
+        "processing_ms": 833.5
+      },
+      {
+        "image": "06_opening_full_32pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.996,
+        "piece_count": 32,
+        "ref_piece_count": 32,
+        "square_agreement": 1.0,
+        "processing_ms": 713.0
+      },
+      {
+        "image": "07_vang_bac_26pcs.jpg",
+        "board_ok": true,
+        "board_conf": 0.9956,
+        "piece_count": 26,
+        "ref_piece_count": 26,
+        "square_agreement": 1.0,
+        "processing_ms": 996.8
+      }
+    ]
+  }
+}

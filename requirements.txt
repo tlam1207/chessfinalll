@@ -1,0 +1,8 @@
+ultralytics>=8.4.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+python-chess>=1.10.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+pytest>=8.0.0
